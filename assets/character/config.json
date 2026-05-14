@@ -1,0 +1,16 @@
+{
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "frameCount": 25,
+    "columns": 5,
+    "fps": 20,
+    "displayWidth": 120,
+    "displayHeight": 120,
+    "groundOffset": 20,
+    "collisionBox": {
+        "x": 30,
+        "y": 30,
+        "width": 55,
+        "height": 65
+    }
+}
